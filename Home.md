@@ -27,12 +27,6 @@
 - [Middleware 설명](Middleware)
 
 ### 🗃 데이터베이스 구조
-- [ERD (Mermaid 코드)](ERD)
 - [ERD 이미지 (도메인별)](ERD-Images)
 
----
 
-## 📌 사용 팁
-
-- 문서는 GitHub Wiki 탭에서 직접 추가하거나 `.wiki` 저장소를 통해 관리할 수 있습니다.
-- ERD 다이어그램은 [Mermaid Live Editor](https://mermaid.live)에서 시각화할 수 있습니다.
